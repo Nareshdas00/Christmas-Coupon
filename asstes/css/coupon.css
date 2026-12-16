@@ -323,7 +323,7 @@
     background: rgba(0,0,0,.22);
     border: 1px dashed #FFD700;
     border-radius: 8px;
-    padding: 7px 12px;
+    padding: 12px 18px;
     min-width: 0;
 }
 
@@ -333,6 +333,7 @@
     color: #ffd9d9;
     font-size: 8px;
     letter-spacing: 1.5px;
+    text-align: center;
 }
 
 .code-content {
@@ -343,7 +344,7 @@
 
 .code-content strong {
     color: #FFD700;
-    font-size: clamp(11px, 2vw, 17px);
+    font-size: clamp(11px, 2vw, 15px);
     letter-spacing: 1px;
     overflow-wrap: anywhere;
 }
