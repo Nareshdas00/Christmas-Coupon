@@ -1,0 +1,522 @@
+
+/* ==================================
+   PREMIUM RECTANGLE COUPON DESIGN
+================================== */
+
+#couponScene {
+    gap: 18px ;
+    justify-content: center;
+    padding: 25px 16px;
+}
+
+.coupon-heading {
+    margin-bottom: 4px;
+}
+
+.coupon-heading .heading-icon {
+    font-size: 30px;
+}
+
+.coupon-heading h2 {
+    color: #FFD700;
+    font-size: clamp(22px, 4vw, 34px);
+    font-weight: 900;
+    margin: 5px 0;
+}
+
+.coupon-heading p {
+    color: #fff;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Coupon Wrapper */
+
+#cwrap {
+    width: min(100%, 720px);
+    perspective: 1400px;
+    transform-style: preserve-3d;
+}
+
+/* Main Rectangle Card */
+
+.coupon {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1.72 / 1;
+    min-height: 310px;
+    max-height: 440px;
+    padding: clamp(15px, 3vw, 28px);
+    border-radius: 18px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 90% 10%, rgba(255,215,0,.15), transparent 30%),
+        linear-gradient(135deg, #e53935, #b71c1c 55%, #5c0008);
+
+    border: 3px solid #FFD700;
+
+    box-shadow:
+        0 20px 55px rgba(0,0,0,.45),
+        0 0 25px rgba(255,215,0,.3),
+        inset 0 0 20px rgba(255,255,255,.08);
+
+    color: #fff;
+    text-align: left;
+
+    transform-style: preserve-3d;
+    transition: box-shadow .4s ease;
+}
+
+.coupon:hover {
+    box-shadow:
+        0 25px 65px rgba(0,0,0,.55),
+        0 0 35px rgba(255,215,0,.5),
+        inset 0 0 20px rgba(255,255,255,.1);
+}
+
+/* Inner Border */
+
+.coupon::before {
+    content: "";
+    position: absolute;
+    inset: 9px;
+    border: 1px solid rgba(255,215,0,.65);
+    border-radius: 12px;
+    pointer-events: none;
+}
+
+/* Decorations */
+
+.coupon-decoration {
+    position: absolute;
+    color: rgba(255,255,255,.15);
+    pointer-events: none;
+}
+
+.decoration-one {
+    top: 18%;
+    right: 25%;
+    font-size: 65px;
+}
+
+.decoration-two {
+    bottom: 20%;
+    right: 8%;
+    font-size: 55px;
+    color: rgba(255,215,0,.25);
+}
+
+.decoration-three {
+    bottom: 10%;
+    left: 42%;
+    font-size: 45px;
+}
+
+/* Header */
+
+.cp-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+
+.cp-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cp-logo {
+    width: clamp(48px, 8vw, 76px);
+    height: clamp(48px, 8vw, 76px);
+    object-fit: contain;
+    background: #fff;
+    padding: 5px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.25);
+}
+
+.cp-brand-text h3 {
+    font-size: clamp(13px, 2vw, 20px);
+    font-weight: 900;
+    color: #FFD700;
+    margin: 0;
+}
+
+.cp-brand-text span {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #fff;
+}
+
+.cp-santa {
+    font-size: clamp(35px, 6vw, 55px);
+    filter: drop-shadow(0 5px 8px rgba(0,0,0,.3));
+}
+
+/* Divider */
+
+.cp-divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #FFD700,
+        transparent
+    );
+    margin: 12px 0;
+}
+
+/* Main Content */
+
+.cp-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    gap: 12px;
+}
+
+.cp-left {
+    flex: 1;
+    min-width: 0;
+}
+
+.cp-tag {
+    display: inline-block;
+    background: rgba(255,215,0,.15);
+    border: 1px solid rgba(255,215,0,.6);
+    color: #FFD700;
+    padding: 5px 10px;
+    border-radius: 30px;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.cp-left h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 4vw, 38px);
+    line-height: 1.05;
+    font-weight: 900;
+    color: #FFD700;
+    margin: 10px 0 4px;
+}
+
+.cp-sub {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: clamp(10px, 1.6vw, 15px);
+    margin: 0 0 8px;
+}
+
+.cp-name {
+    font-size: clamp(11px, 1.8vw, 15px);
+    font-weight: 600;
+    margin: 7px 0;
+}
+
+.cp-name span {
+    color: #FFD700;
+    font-weight: 900;
+}
+
+.cp-small {
+    font-size: clamp(9px, 1.4vw, 12px);
+    color: #ffd9d9;
+    margin: 5px 0;
+}
+
+.cp-food {
+    color: #FFD700;
+    font-size: clamp(16px, 3vw, 27px);
+    font-weight: 900;
+    margin: 5px 0;
+    letter-spacing: 1px;
+}
+
+/* Discount Badge */
+
+.cp-right {
+    width: 28%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cp-badge {
+    width: clamp(90px, 15vw, 180px);
+    aspect-ratio: 1;
+    border-radius: 5px;
+
+    background: radial-gradient(
+        circle at 35% 30%,
+        #fff3b0,
+        #FFD700 55%,
+        #d9a400
+    );
+
+    border: 4px solid #fff1a0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: #7F0000;
+
+    box-shadow:
+        0 0 0 5px rgba(255,215,0,.15),
+        0 0 30px rgba(255,215,0,.5);
+
+    animation: badgePulse 2.5s infinite;
+}
+
+.cp-badge strong {
+    font-size: clamp(27px, 5vw, 28px);
+    font-weight: 900;
+    line-height: 1;
+    padding-top: 5px;
+}
+
+.badge-top,
+.badge-bottom {
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.cp-gift-text {
+    color: #FFD700;
+    font-size: 10px;
+    margin-top: 12px;
+    text-align: center;
+}
+
+@keyframes badgePulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.07);
+    }
+}
+
+/* Footer */
+
+.cp-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    z-index: 2;
+}
+
+.cp-code {
+    background: rgba(0,0,0,.22);
+    border: 1px dashed #FFD700;
+    border-radius: 8px;
+    padding: 7px 12px;
+    min-width: 0;
+}
+
+.cp-code small,
+.cp-exp span {
+    display: block;
+    color: #ffd9d9;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+.code-content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.code-content strong {
+    color: #FFD700;
+    font-size: clamp(11px, 2vw, 17px);
+    letter-spacing: 1px;
+    overflow-wrap: anywhere;
+}
+
+.code-content span {
+    font-size: 16px;
+}
+
+.cp-exp {
+    text-align: right;
+}
+
+.cp-exp strong {
+    display: block;
+    color: #FFD700;
+    font-size: clamp(10px, 1.7vw, 15px);
+    margin-top: 5px;
+}
+
+.cp-bottom-text {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    font-size: 8px;
+    color: #FFD700;
+    letter-spacing: 1.5px;
+    margin-top: 10px;
+}
+
+/* Action Buttons */
+
+.coupon-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.coupon-actions .btn {
+    min-width: 180px;
+}
+
+.coupon-note {
+    color: #fff;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 600px) {
+
+    #couponScene {
+        padding: 15px 10px;
+        gap: 12px;
+    }
+
+    #cwrap {
+        width: 100%;
+    }
+
+    .coupon {
+        aspect-ratio: 1.35 / 1;
+        min-height: 270px;
+        max-height: none;
+        padding: 15px;
+        border-radius: 13px;
+    }
+
+    .cp-divider {
+        margin: 8px 0;
+    }
+
+    .cp-brand {
+        gap: 7px;
+    }
+
+    .cp-logo {
+        width: 42px;
+        height: 42px;
+    }
+
+    .cp-brand-text h3 {
+        font-size: 12px;
+    }
+
+    .cp-brand-text span {
+        font-size: 7px;
+        letter-spacing: .5px;
+    }
+
+    .cp-santa {
+        font-size: 32px;
+    }
+
+    .cp-tag {
+        font-size: 7px;
+        padding: 4px 7px;
+    }
+
+    .cp-badge {
+        width: 78px;
+        border-width: 3px;
+    }
+
+    .cp-badge strong {
+        font-size: 27px;
+    }
+
+    .badge-top,
+    .badge-bottom {
+        font-size: 8px;
+    }
+
+    .cp-gift-text {
+        font-size: 8px;
+    }
+
+    .cp-code {
+        padding: 6px 7px;
+    }
+
+    .cp-code small,
+    .cp-exp span {
+        font-size: 7px;
+    }
+
+    .code-content strong {
+        font-size: 10px;
+    }
+
+    .cp-exp strong {
+        font-size: 10px;
+    }
+
+    .cp-bottom-text {
+        font-size: 6px;
+        letter-spacing: .7px;
+    }
+
+    .coupon-actions {
+        gap: 8px;
+    }
+
+    .coupon-actions .btn {
+        min-width: 150px;
+        font-size: 12px;
+        padding: 12px;
+    }
+}
+
+@media(max-width: 360px) {
+
+    .coupon {
+        min-height: 250px;
+        padding: 12px;
+    }
+
+    .cp-right {
+        width: 25%;
+    }
+
+    .cp-badge {
+        width: 65px;
+    }
+
+    .cp-badge strong {
+        font-size: 23px;
+    }
+
+    .cp-food {
+        font-size: 14px;
+    }
+}
+
