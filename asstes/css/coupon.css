@@ -278,7 +278,7 @@
 }
 
 .cp-badge strong {
-    font-size: clamp(27px, 5vw, 28px);
+    font-size: clamp(27px, 5vw, 28px); 
     font-weight: 900;
     line-height: 1;
     padding-top: 5px;

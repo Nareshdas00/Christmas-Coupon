@@ -20,15 +20,15 @@
   <div id="loader"><i></i>Loading Christmas magic…</div>
 
   <section class="panel" id="form">
-    <form class="card" id="f" novalidate>
-      <div class="ico"><img src="asstes/images/logo.png" alt=""  ></div>
+    <form class="card" id="f" action="" novalidate>
+      <div class="ico"><img src="asstes/images/logo.png" alt=""></div>
       <h1>Welcome to Christmas Magic!</h1>
       <p>Enter your details to unlock your special surprise.</p>
-      <div class="field" id="fn"><label for="name">Full name</label><input id="name" autocomplete="name"
+      <div class="field" id="fn"><label for="name">Full name</label><input id="name" name="name" autocomplete="name"
           placeholder="Your full name">
         <div class="err">Enter your full name (at least 2 letters).</div>
       </div>
-      <div class="field" id="fp"><label for="phone">Phone number</label><input id="phone" inputmode="numeric"
+      <div class="field" id="fp"><label for="phone">Phone number</label><input id="phone" name="phone" inputmode="numeric"
           autocomplete="tel" placeholder="10-digit mobile number" maxlength="14">
         <div class="err">Enter a valid 10-digit Indian mobile number starting with 6–9.</div>
       </div>
@@ -49,145 +49,141 @@
   <section class="panel bot" id="santaText">
     <h2>Ho Ho Ho! Merry Christmas!</h2>
     <p>Santa has a special gift for you!</p><button class="btn" id="openBtn">Open Your Christmas Gift</button>
-  </section>
+  </section>    
 
 
-<section class="panel" id="couponScene">
+  <section class="panel" id="couponScene">
 
     <div class="coupon-heading">
-        <span class="heading-icon">🎄</span>
-        <h2>Your Christmas Surprise!</h2>
-        <p>Santa has a special gift for you</p>
+      <span class="heading-icon">🎄</span>
+      <h2>Your Christmas Surprise!</h2>
+      <p>Santa has a special gift for you</p>
     </div>
 
     <div id="cwrap">
 
-        <div class="coupon" id="cv">
+      <div class="coupon" id="cv">
 
-            <!-- Decorative Background -->
-            <div class="coupon-decoration decoration-one">❄</div>
-            <div class="coupon-decoration decoration-two">✦</div>
-            <div class="coupon-decoration decoration-three">❄</div>
+        <!-- Decorative Background -->
+        <div class="coupon-decoration decoration-one">❄</div>
+        <div class="coupon-decoration decoration-two">✦</div>
+        <div class="coupon-decoration decoration-three">❄</div>
 
-            <!-- Coupon Top Header -->
-            <div class="cp-head">
+        <!-- Coupon Top Header -->
+        <div class="cp-head">
 
-                <div class="cp-brand">
+          <div class="cp-brand">
 
-                    <img
-                        src="asstes/images/logo.png"
-                        alt="Chicken Tarka Logo"
-                        class="cp-logo"
-                    >
+            <img src="asstes/images/logo.png" alt="Chicken Tarka Logo" class="cp-logo">
 
-                    <div class="cp-brand-text">
-                        <h3>CHICKEN TARKA</h3>
-                        <span>CHRISTMAS SPECIAL OFFER</span>
-                    </div>
-
-                </div>
-
-                <div class="cp-santa">🎅</div>
-
+            <div class="cp-brand-text">
+              <h3>CHICKEN TARKA</h3>
+              <span>CHRISTMAS SPECIAL OFFER</span>
             </div>
 
-            <div class="cp-divider"></div>
+          </div>
 
-            <!-- Coupon Main Content -->
-            <div class="cp-content">
-
-                <div class="cp-left">
-
-                    <span class="cp-tag">
-                        ✨ EXCLUSIVE CHRISTMAS GIFT
-                    </span>
-
-                    <h2>MERRY CHRISTMAS!</h2>
-
-                    <p class="cp-sub">
-                        Your Special Christmas Gift
-                    </p>
-
-                    <p class="cp-name">
-                        Congratulations,
-                        <span id="cname">Friend</span>!
-                    </p>
-
-                    <p class="cp-small">
-                        Enjoy your exclusive discount on
-                    </p>
-
-                    <h3 class="cp-food">
-                        CHICKEN TARKA
-                    </h3>
-
-                </div>
-
-                <!-- Discount Badge -->
-                <div class="cp-right">
-
-                    <div class="cp-badge">
-                        <span class="badge-top">Coupon Code</span>
-                        <strong>XMAS25</strong>
-                    </div>
-
-                    <span class="cp-gift-text">
-                        A Gift From Santa
-                    </span>
-
-                </div>
-
-            </div>
-
-            <div class="cp-divider"></div>
-
-            <!-- Coupon Footer -->
-            <div class="cp-footer">
-
-                <div class="cp-code">
-                    <small>YOUR COUPON CODE</small>
-
-                    <div class="code-content">
-                        <strong>CTARKA-XMAS25</strong>
-                        <span>🎁</span>
-                    </div>
-                </div>
-
-                <div class="cp-exp">
-                    <span>VALID UNTIL</span>
-                    <strong>31 DEC 2026</strong>
-                </div>
-
-            </div>
-
-            <div class="cp-bottom-text">
-                ✨ SPREAD JOY · SHARE HAPPINESS · MERRY CHRISTMAS ✨
-            </div>
+          <div class="cp-santa">🎅</div>
 
         </div>
+
+        <div class="cp-divider"></div>
+
+        <!-- Coupon Main Content -->
+        <div class="cp-content">
+
+          <div class="cp-left">
+
+            <span class="cp-tag">
+              ✨ EXCLUSIVE CHRISTMAS GIFT
+            </span>
+
+            <h2>MERRY CHRISTMAS!</h2>
+
+            <p class="cp-sub">
+              Your Special Christmas Gift
+            </p>
+
+            <p class="cp-name">
+              Congratulations,
+              <span id="cname">Friend</span>!
+            </p>
+
+            <p class="cp-small">
+              Enjoy your exclusive discount on
+            </p>
+
+            <h3 class="cp-food">
+              CHICKEN TARKA
+            </h3>
+
+          </div>
+
+          <!-- Discount Badge -->
+          <div class="cp-right">
+
+            <div class="cp-badge">
+              <span class="badge-top">Coupon Code</span>
+              <strong>XMAS25</strong>
+            </div>
+
+            <span class="cp-gift-text">
+              A Gift From Santa
+            </span>
+
+          </div>
+
+        </div>
+
+        <div class="cp-divider"></div>
+
+        <!-- Coupon Footer -->
+        <div class="cp-footer">
+
+          <div class="cp-code">
+            <small>YOUR COUPON CODE</small>
+
+            <div class="code-content">
+              <strong>CTARKA-XMAS25</strong>
+              <span>🎁</span>
+            </div>
+          </div>
+
+          <div class="cp-exp">
+            <span>VALID UNTIL</span>
+            <strong>31 DEC 2026</strong>
+          </div>
+
+        </div>
+
+        <div class="cp-bottom-text">
+          ✨ SPREAD JOY · SHARE HAPPINESS · MERRY CHRISTMAS ✨
+        </div>
+
+      </div>
 
     </div>
 
     <!-- Action Buttons -->
     <div class="coupon-actions">
 
-        <button class="btn alt" id="dl">
-            <span>⬇</span> Download Coupon
-        </button>
+      <button class="btn alt" id="dl">
+        <span>⬇</span> Download Coupon
+      </button>
 
-        <button class="btn" id="claim" style="opacity:0;">
-            Claim Your Gift
-        </button>
+      <button class="btn" id="claim" style="opacity:0;">
+        Claim Your Gift
+      </button>
 
     </div>
 
     <p class="coupon-note">
-        🎄 Your exclusive Christmas surprise is ready!
+      🎄 Your exclusive Christmas surprise is ready!
     </p>
 
-</section>
+  </section>
 
-  
+
   <!-- <section class="panel" id="couponScene">
     <div id="cwrap">
       <div class="coupon" id="cv">
@@ -224,21 +220,21 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <script src="asstes/js/main.js"></script>
 
-  
+
   <script>
 
-/* ===== HTML COUPON DOWNLOAD ===== */
+    /* ===== HTML COUPON DOWNLOAD ===== */
 
-$("#dl").onclick = async () => {
+    $("#dl").onclick = async () => {
 
-    const coupon = $("#cv");
+      const coupon = $("#cv");
 
-    try {
+      try {
 
         const canvas = await html2canvas(coupon, {
-            scale: 2,
-            backgroundColor: null,
-            useCORS: true
+          scale: 2,
+          backgroundColor: null,
+          useCORS: true
         });
 
         const link = document.createElement("a");
@@ -249,15 +245,15 @@ $("#dl").onclick = async () => {
 
         link.click();
 
-    } catch (error) {
+      } catch (error) {
 
         console.error("Coupon download error:", error);
 
         alert("Unable to download coupon. Please try again.");
 
-    }
+      }
 
-};
+    };
 
   </script>
 </body>
